@@ -1,0 +1,30 @@
+[
+    {
+        "id": 1,
+        "nombre": "Bariloche",
+        "descripcion": "Disfrutá de paisajes únicos, lagos y montañas.",
+        "precio": 850000,
+        "imagen": "./img/bariloche.jpg"
+    },
+    {
+        "id": 2,
+        "nombre": "Cataratas del Iguazú",
+        "descripcion": "Conocé una de las siete maravillas naturales del mundo.",
+        "precio": 720000,
+        "imagen": "./img/cataratas.jpg"
+    },
+    {
+        "id": 3,
+        "nombre": "Mendoza",
+        "descripcion": "Viví la experiencia del vino y la Cordillera de los Andes.",
+        "precio": 690000,
+        "imagen": "./img/mendoza.jpg"
+    },
+    {
+        "id": 4,
+        "nombre": "Ushuaia",
+        "descripcion": "Descubrí la ciudad más austral del mundo.",
+        "precio": 980000,
+        "imagen": "./img/ushuaia.jpg"
+    }
+]
