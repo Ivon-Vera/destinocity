@@ -48,10 +48,4 @@ Podés ingresar y probar la página desde el siguiente enlace:
 - 🌐 [Ver página online](https://destinocity.vercel.app/)
 - 💻 [Ver código en GitHub](https://github.com/Ivon-Vera/destinocity)
 
-
-
-Promesas.
-
-Template literals.
-
 Uso de LocalStorage para guardar información.
