@@ -58,7 +58,7 @@ index.html: es la página principal del proyecto.
 
 Podés ingresar y probar la página desde el siguiente enlace:
 
-Destinocity -[Ver página](destinocity.vercel.app)
+Destinocity -[Ver página](https://github.com/Ivon-Vera/destinocity)
 
 📚 Lo que aprendí
 
